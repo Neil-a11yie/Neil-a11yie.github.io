@@ -24,7 +24,7 @@ I prepared the bowl for 3D printing.
 
 ## Transducer Test
 
-We tested two transducers in water to try to measure sound waves. My brother (Daniel Li) worked on the electronics shown alongside the test. The project was not completed.
+We tested two transducers in water to try to measure sound waves. My brother (Daniel Li) worked on the electronics shown alongside the test. 
 
 {% include image-gallery.html images="transducer-test.jpg" height="400" %}
 

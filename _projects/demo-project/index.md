@@ -8,7 +8,7 @@ main-image: /rc-model.png
 
 ## Onshape Model
 
-I designed this model in Onshape and worked on 3D printing.
+I designed this model in Onshape and worked on 3D printing. Both images are from Onshape.
 
 {% include image-gallery.html images="rc-model.png" height="400" %}
 

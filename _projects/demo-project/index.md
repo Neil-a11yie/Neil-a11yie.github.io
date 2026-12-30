@@ -19,3 +19,5 @@ I designed this model in Onshape and worked on 3D printing.
 {% include image-gallery.html images="rc-steering.png" height="400" %}
 
 (Daniel Li)
+
+A photo of the final result is on [my brother Daniel's website](https://luknal.github.io/projects/1RCcar/index/).

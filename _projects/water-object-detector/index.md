@@ -12,7 +12,7 @@ I calibrated and designed the bowl in Onshape with holes for 20 sensors, prepare
 
 {% include image-gallery.html images="IMG_2728.JPG" height="400" %}
 
-(Daniel Li)
+
 
 ## Print Preparation
 
@@ -20,7 +20,7 @@ I prepared the bowl for 3D printing.
 
 {% include image-gallery.html images="image.PNG" height="400" %}
 
-(Daniel Li)
+
 
 ## Transducer Test
 
@@ -28,4 +28,4 @@ We tested two transducers in water to try to measure sound waves. My brother (Da
 
 {% include image-gallery.html images="transducer-test.jpg" height="400" %}
 
-(Daniel Li)
+
